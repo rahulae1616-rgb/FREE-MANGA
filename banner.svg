@@ -32,11 +32,10 @@
       </stop>
     </linearGradient>
 
-    <!-- Glow Filter -->
+    <!-- Subtle Sleek Text Glow Filter -->
     <filter id="fmGlow" x="-20%" y="-20%" width="140%" height="140%">
-      <feGaussianBlur stdDeviation="4.5" result="blur"/>
+      <feGaussianBlur stdDeviation="1.5" result="blur"/>
       <feMerge>
-        <feMergeNode in="blur"/>
         <feMergeNode in="blur"/>
         <feMergeNode in="SourceGraphic"/>
       </feMerge>
